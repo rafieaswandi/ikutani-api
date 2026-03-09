@@ -17,11 +17,11 @@ class EventController extends Controller
     {
         $validated = $request->validate([
             'name' => 'required|string',
-            'description' => 'required|string',
+            'desc' => 'required|string',
             'images' => 'required|array|min:1',
             'images.*' => 'image|mimes:jpeg,png,jpg|max:2048',
             'date' => 'required|date',
-            'max_reservation' => 'required|integer|min:1',
+            'max_reservations' => 'required|integer|min:1',
         ]);
 
         $imagePaths = [];
